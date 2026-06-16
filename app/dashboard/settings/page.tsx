@@ -245,7 +245,10 @@ const Profile = () => {
 
           {/* Submit Button */}
           <div className="flex justify-end pt-4">
-            <Button type="submit" className="bg-[#75B3FF] text-white px-8">
+            <Button
+              type="submit"
+              className="bg-[#75B3FF] hover:bg-[#75B3FF]/90 text-white px-8"
+            >
               Edit Profile
             </Button>
           </div>
@@ -282,7 +285,7 @@ const Profile = () => {
                       </span>
                     </div>
 
-                    <Button className="text-[#75B3FF] hover:bg-[#75B3FF]/10">
+                    <Button className="bg-[#75B3FF] hover:bg-[#75B3FF]/90">
                       Save
                     </Button>
                   </div>
@@ -339,7 +342,7 @@ const Profile = () => {
               ))}
 
               <div className="pt-2">
-                <Button className="text-[#75B3FF] hover:bg-[#75B3FF]/10">
+                <Button className="bg-[#75B3FF] hover:bg-[#75B3FF]/90">
                   Save Prices
                 </Button>
               </div>
@@ -451,7 +454,7 @@ const Profile = () => {
           <div className="flex justify-end pt-4">
             <Button
               type="submit"
-              className="text-[#75B3FF] hover:bg-[#75B3FF]/10 px-8"
+              className="bg-[#75B3FF] hover:bg-[#75B3FF]/90 px-8"
             >
               Change Password
             </Button>
