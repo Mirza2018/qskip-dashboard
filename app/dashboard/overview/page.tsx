@@ -12,6 +12,7 @@ import {
   CalendarDays,
   ListTodo,
   Ticket,
+  PoundSterling,
 } from "lucide-react";
 import {
   AreaChart,
@@ -170,10 +171,10 @@ export default function OverviewPage() {
     <div className="space-y-6">
       {/* Stats Cards */}
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
-        <StatCard icon={Euro} label="Total revenue" value="€12223" />
+        <StatCard icon={PoundSterling} label="Total revenue" value="£12223" />
         <StatCard icon={CalendarDays} label="Bookings" value="4567" />
         <StatCard icon={ListTodo} label="Pending" value="1222" />
-        <StatCard icon={Ticket} label="Passes Sold Today" value="$12334" />
+        <StatCard icon={Ticket} label="Passes Sold Today" value="12334" />
       </div>
 
       {/* Charts */}
@@ -182,7 +183,7 @@ export default function OverviewPage() {
         <Card className="bg-white p-6 border border-[var(--secondary-bg)] shadow-sm">
           <div className="flex items-center justify-between mb-6">
             <h2 className="text-lg font-semibold text-[var(--secondary-text)]">
-              Bookings
+              Passes sold
             </h2>
             <Select value={selectedYear} onValueChange={setSelectedYear}>
               <SelectTrigger className="w-24 h-9 text-sm">
