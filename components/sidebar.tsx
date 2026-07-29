@@ -16,6 +16,7 @@ import {
   BanknoteArrowDown,
   Siren,
   Cpu,
+  Lock,
 } from "lucide-react";
 import { cn } from "@/lib/utils";
 import {
@@ -85,6 +86,7 @@ const navItems: NavItem[] = [
   // },
 
   { label: "Profile Settings", href: "/dashboard/settings", icon: Settings },
+  { label: "permission", href: "/dashboard/permission", icon: Lock },
 ];
 
 export function Sidebar() {
