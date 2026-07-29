@@ -65,16 +65,16 @@ const navItems: NavItem[] = [
     icon: BanknoteArrowDown,
     href: "/dashboard/refunds",
   },
-  {
-    label: "Fraud ",
-    icon: Siren,
-    href: "/dashboard/fraud",
-  },
-  {
-    label: "Sensors ",
-    icon: Cpu,
-    href: "/dashboard/sensors",
-  },
+  // {
+  //   label: "Fraud ",
+  //   icon: Siren,
+  //   href: "/dashboard/fraud",
+  // },
+  // {
+  //   label: "Sensors ",
+  //   icon: Cpu,
+  //   href: "/dashboard/sensors",
+  // },
   // {
   //   label: "Raffles",
   //   icon: Briefcase,
