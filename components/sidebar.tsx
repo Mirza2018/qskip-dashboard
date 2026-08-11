@@ -17,6 +17,7 @@ import {
   Siren,
   Cpu,
   Lock,
+  UserCog,
 } from "lucide-react";
 import { cn } from "@/lib/utils";
 import {
@@ -54,6 +55,7 @@ const navItems: NavItem[] = [
     icon: Users,
     href: "/dashboard/users",
   },
+  { label: "Staff", href: "/dashboard/permission", icon: UserCog },
   { label: "Earnings", href: "/dashboard/earnings", icon: TrendingUp },
   {
     label: "Payments",
@@ -86,7 +88,6 @@ const navItems: NavItem[] = [
   // },
 
   { label: "Profile Settings", href: "/dashboard/settings", icon: Settings },
-  { label: "permission", href: "/dashboard/permission", icon: Lock },
 ];
 
 export function Sidebar() {
