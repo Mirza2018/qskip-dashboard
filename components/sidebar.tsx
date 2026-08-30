@@ -1,33 +1,33 @@
 "use client";
 
-import { useState } from "react";
-import Link from "next/link";
-import { usePathname } from "next/navigation";
-import {
-  Home,
-  Users,
-  Briefcase,
-  TrendingUp,
-  Settings,
-  PanelLeft,
-  ChevronDown,
-  Building2,
-  CreditCard,
-  BanknoteArrowDown,
-  Siren,
-  Cpu,
-  Lock,
-  UserCog,
-} from "lucide-react";
-import { cn } from "@/lib/utils";
+import { Avatar, AvatarFallback } from "@/components/ui/avatar";
 import {
   DropdownMenu,
   DropdownMenuContent,
   DropdownMenuItem,
   DropdownMenuTrigger,
 } from "@/components/ui/dropdown-menu";
-import { Avatar, AvatarFallback } from "@/components/ui/avatar";
-import Image from "next/image";
+import { cn } from "@/lib/utils";
+import {
+  BanknoteArrowDown,
+  Building2,
+  ChevronDown,
+  CreditCard,
+  Home,
+  PanelLeft,
+  Settings,
+  TrendingUp,
+  UserCog,
+  Users,
+  RotateCcwIcon,
+  BookOpen,
+  Ticket,
+  Inbox,
+  Cpu,
+} from "lucide-react";
+import Link from "next/link";
+import { usePathname } from "next/navigation";
+import { useState } from "react";
 
 type NavItem = {
   label: string;
@@ -55,6 +55,17 @@ const navItems: NavItem[] = [
     icon: Users,
     href: "/dashboard/users",
   },
+
+  {
+    label: "Inbox",
+    icon: Inbox,
+    href: "/dashboard/inbox",
+  },
+  {
+    label: "Tickets",
+    icon: Ticket,
+    href: "/dashboard/tickets",
+  },
   { label: "Staff", href: "/dashboard/permission", icon: UserCog },
   { label: "Earnings", href: "/dashboard/earnings", icon: TrendingUp },
   {
@@ -67,16 +78,28 @@ const navItems: NavItem[] = [
     icon: BanknoteArrowDown,
     href: "/dashboard/refunds",
   },
+  {
+    label: "Sensors ",
+    icon: Cpu,
+    href: "/dashboard/sensors",
+  },
+  {
+    label: "Knowledge Base",
+    icon: BookOpen,
+    href: "/dashboard/knowledge",
+  },
+  {
+    label: "Activity Log",
+    icon: RotateCcwIcon,
+    href: "/dashboard/activity-log",
+  },
+
   // {
   //   label: "Fraud ",
   //   icon: Siren,
   //   href: "/dashboard/fraud",
   // },
-  // {
-  //   label: "Sensors ",
-  //   icon: Cpu,
-  //   href: "/dashboard/sensors",
-  // },
+
   // {
   //   label: "Raffles",
   //   icon: Briefcase,
